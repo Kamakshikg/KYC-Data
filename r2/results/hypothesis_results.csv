@@ -1,0 +1,6 @@
+hypothesis,supported,detail
+X1 trade-off holds under stress,True,"R1: gap 0.23pp, time ratio 0.836; R2: gap 0.17pp, time ratio 0.825; R3: gap 0.37pp, time ratio 0.778"
+X2 CS beats accuracy-only in a stress scenario,False,R2 CS-pooled minus Accuracy-only: -0.173±0.116pp; R2 CS-pooled minus Reputation (decayed): -0.187±0.096pp; R3 CS-pooled minus Accuracy-only: -0.367±0.239pp; R3 CS-pooled minus Reputation (decayed): -0.367±0.209pp
+X3 beats quality-blind in every scenario,False,R1 vs Random: +0.107±0.091pp ok; R1 vs Round-robin: +0.087±0.125pp no; R2 vs Random: +0.040±0.125pp no; R2 vs Round-robin: +0.020±0.126pp no; R3 vs Random: +0.007±0.301pp no; R3 vs Round-robin: -0.007±0.292pp no
+X4 AV/TC matter in R3 (where applicable),True,"CS-default remove AV: dAcc -0.13pp, dTime +5.2% -> matters; CS-default remove TC: dAcc +0.89pp, dTime -10.6% -> matters; CS-pooled remove AV: n/a (weight already 0); CS-pooled remove TC: n/a (weight already 0)"
+X5 adaptive stats speed recovery (R1),False,W50 mean 125.5 cases; EMA mean 99.2; paired diff 26.4±32.7

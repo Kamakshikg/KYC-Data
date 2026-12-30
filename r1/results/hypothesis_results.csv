@@ -1,0 +1,9 @@
+variant,hypothesis,supported,detail
+CS-default,H1 accuracy vs quality-blind,False,"vs Random: dAcc -0.0127±0.0033, dFRR +0.0009±0.0019; vs Round-robin: dAcc -0.0124±0.0027, dFRR +0.0015±0.0020"
+CS-default,H2 accuracy/speed trade-off,True,gap to accuracy-only 2.92pp (limit 2pp); time ratio 0.741 (limit 0.85) -> rule(a) fail; dominated by single-metric: none -> rule(b) pass
+CS-default,H3 recovery after degradation,False,"mean recovery 185.7 cases (limit 50); others { Random: 250.0, Round-robin: 250.0, Availability-only: 111.6 }; never recovered seeds 14/30"
+CS-default,H4 each parameter contributes,False,"VA: dAcc -0.31pp, dTime -1.4% -> no clear effect; NRT: dAcc +2.53pp, dTime +38.1% -> matters; TC: dAcc +0.01pp, dTime +0.4% -> no clear effect; AV: dAcc +0.07pp, dTime -1.8% -> no clear effect; FRR_Score: dAcc -0.18pp, dTime -1.1% -> no clear effect"
+CS-tuned,H1 accuracy vs quality-blind,True,"vs Random: dAcc +0.0057±0.0034, dFRR -0.0036±0.0017; vs Round-robin: dAcc +0.0059±0.0030, dFRR -0.0030±0.0015"
+CS-tuned,H2 accuracy/speed trade-off,True,gap to accuracy-only 1.09pp (limit 2pp); time ratio 0.870 (limit 0.85) -> rule(a) fail; dominated by single-metric: none -> rule(b) pass
+CS-tuned,H3 recovery after degradation,False,"mean recovery 58.8 cases (limit 50); others { Random: 250.0, Round-robin: 250.0, Availability-only: 111.6 }; never recovered seeds 0/30"
+CS-tuned,H4 each parameter contributes,False,"VA: dAcc -1.75pp, dTime -16.0% -> matters; NRT: dAcc +1.03pp, dTime +14.4% -> matters; TC: dAcc -0.12pp, dTime -0.8% -> no clear effect; AV: dAcc +0.00pp, dTime +0.0% -> no clear effect; FRR_Score: dAcc -1.07pp, dTime -11.4% -> matters"
