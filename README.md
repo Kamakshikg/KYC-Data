@@ -8,4 +8,4 @@ Results behind the manuscript. Simulation data are synthetic; no personal data a
 | `r2/results/` | Stress scenarios, sensitivity, network size, accuracy-floor variant |
 | `fabric/results/` | Caliper reports of three runs and their combined table |
 
-Code that produced these files: [code repository link]
+Code that produced these files: https://github.com/Kamakshikg/KYC-Code.git
